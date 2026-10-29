@@ -2,3 +2,7 @@
 ## 2026-10-29
 - Reworded a few points that were too vague.
 
+
+## 2026-10-29
+- Cleaned up the notes from earlier in the week.
+
