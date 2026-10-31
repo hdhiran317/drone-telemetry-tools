@@ -6,3 +6,7 @@
 ## 2026-10-29
 - Cleaned up the notes from earlier in the week.
 
+
+## 2026-10-30
+- Sketched the rough shape of the next piece.
+
