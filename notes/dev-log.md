@@ -10,3 +10,7 @@
 ## 2026-10-30
 - Sketched the rough shape of the next piece.
 
+
+## 2026-10-31
+- Trimmed duplicated bullets out of the doc.
+
