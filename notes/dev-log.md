@@ -14,3 +14,7 @@
 ## 2026-10-31
 - Trimmed duplicated bullets out of the doc.
 
+
+## 2026-10-31
+- Added a short summary at the top for context.
+
