@@ -18,3 +18,7 @@
 ## 2026-10-31
 - Added a short summary at the top for context.
 
+
+## 2026-11-01
+- Jotted down a few ideas; nothing decided yet.
+
