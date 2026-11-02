@@ -22,3 +22,7 @@
 ## 2026-11-01
 - Jotted down a few ideas; nothing decided yet.
 
+
+## 2026-11-01
+- Cleaned up the notes from earlier in the week.
+
