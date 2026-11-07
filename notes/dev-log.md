@@ -34,3 +34,7 @@
 ## 2026-11-05
 - Added a short summary at the top for context.
 
+
+## 2026-11-06
+- Moved a couple of items to the backlog.
+
