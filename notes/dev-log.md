@@ -38,3 +38,7 @@
 ## 2026-11-06
 - Moved a couple of items to the backlog.
 
+
+## 2026-11-09
+- Ran through the checklist again and fixed wording.
+
