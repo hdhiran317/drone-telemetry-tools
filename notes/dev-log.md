@@ -42,3 +42,7 @@
 ## 2026-11-09
 - Ran through the checklist again and fixed wording.
 
+
+## 2026-11-10
+- Trimmed duplicated bullets out of the doc.
+
