@@ -46,3 +46,7 @@
 ## 2026-11-10
 - Trimmed duplicated bullets out of the doc.
 
+
+## 2026-11-14
+- Moved a couple of items to the backlog.
+
