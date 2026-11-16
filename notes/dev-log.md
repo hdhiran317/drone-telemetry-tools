@@ -54,3 +54,7 @@
 ## 2026-11-15
 - Cleaned up the notes from earlier in the week.
 
+
+## 2026-11-15
+- Moved a couple of items to the backlog.
+
