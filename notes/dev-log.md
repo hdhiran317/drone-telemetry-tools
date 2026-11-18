@@ -62,3 +62,7 @@
 ## 2026-11-17
 - Ran through the checklist again and fixed wording.
 
+
+## 2026-11-18
+- Cleaned up the notes from earlier in the week.
+
