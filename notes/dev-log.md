@@ -70,3 +70,7 @@
 ## 2026-11-19
 - Jotted down a few ideas; nothing decided yet.
 
+
+## 2026-11-21
+- Ran through the checklist again and fixed wording.
+
