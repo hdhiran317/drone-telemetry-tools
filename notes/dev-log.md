@@ -78,3 +78,7 @@
 ## 2026-11-21
 - Ran through the checklist again and fixed wording.
 
+
+## 2026-11-23
+- Reviewed open threads and wrote down next steps.
+
