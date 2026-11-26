@@ -82,3 +82,7 @@
 ## 2026-11-23
 - Reviewed open threads and wrote down next steps.
 
+
+## 2026-11-25
+- Cleaned up the notes from earlier in the week.
+
