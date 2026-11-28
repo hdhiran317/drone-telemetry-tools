@@ -90,3 +90,7 @@
 ## 2026-11-26
 - Jotted down a few ideas; nothing decided yet.
 
+
+## 2026-11-27
+- Trimmed duplicated bullets out of the doc.
+
