@@ -98,3 +98,7 @@
 ## 2026-11-29
 - Cleaned up the notes from earlier in the week.
 
+
+## 2026-12-01
+- Trimmed duplicated bullets out of the doc.
+
