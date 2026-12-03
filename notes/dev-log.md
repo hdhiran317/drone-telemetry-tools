@@ -102,3 +102,7 @@
 ## 2026-12-01
 - Trimmed duplicated bullets out of the doc.
 
+
+## 2026-12-03
+- Jotted down a few ideas; nothing decided yet.
+
