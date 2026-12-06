@@ -106,3 +106,7 @@
 ## 2026-12-03
 - Jotted down a few ideas; nothing decided yet.
 
+
+## 2026-12-06
+- Ran through the checklist again and fixed wording.
+
