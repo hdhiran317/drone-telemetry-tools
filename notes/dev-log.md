@@ -110,3 +110,7 @@
 ## 2026-12-06
 - Ran through the checklist again and fixed wording.
 
+
+## 2026-12-07
+- Reworded a few points that were too vague.
+
