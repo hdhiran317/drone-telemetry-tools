@@ -114,3 +114,7 @@
 ## 2026-12-07
 - Reworded a few points that were too vague.
 
+
+## 2026-12-08
+- Trimmed duplicated bullets out of the doc.
+
